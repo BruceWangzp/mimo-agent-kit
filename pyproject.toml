@@ -30,7 +30,7 @@ dev = [
 
 [project.urls]
 Homepage = "https://mycrypto.vimfuture.cc"
-Repository = "https://github.com/yourusername/mimo-agent-kit"
+Repository = "https://github.com/BruceWangzp/mimo-agent-kit"
 
 [tool.setuptools.packages.find]
 where = ["src"]
